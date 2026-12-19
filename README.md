@@ -59,7 +59,7 @@
 <body>
   <header>
     <div class="container">
-      <h1>YOUR NAME</h1>
+      <h1>Teja</h1>
       <p class="subtitle">Educational Portal • Lecture Videos • Projects • Notes • Source Code</p>
       <nav aria-label="Primary">
         <a href="index.html">Home</a>
